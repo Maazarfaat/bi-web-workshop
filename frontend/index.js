@@ -41,4 +41,5 @@ function randomUser(){
             userName.innerHTML=user.name.first + " " + user.name.last;
             userGender.innerHTML=user.gender;
         });
-}
+ }
+

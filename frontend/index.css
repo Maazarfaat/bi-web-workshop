@@ -1,7 +1,19 @@
 body{
-    background-color:bisque;
+    background-color:gainsboro;
+    margin: 0px;
 }
-
+.navbar{
+    background-color:bisque;
+    padding: 10px;
+    margin-bottom: 100px;
+    margin-top: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    text-align: center;
+     border-style: solid;
+    border-width: 2px;
+    border-color: black;
+}
 .card{
     border-style: solid;
     border-width: 2px;
@@ -29,4 +41,15 @@ body{
 .card button:hover{
     background-color:bisque;
     cursor: pointer;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.navbar a:hover{
+    font-weight: bold;
 }
